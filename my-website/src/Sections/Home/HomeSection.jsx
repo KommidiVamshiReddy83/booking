@@ -1,4 +1,5 @@
 import React from "react";
+// import { useNavigate } from "react-router-dom"; // Remove this import
 import "./homeSection.css";
 
 const features = [
@@ -20,6 +21,8 @@ const features = [
 ];
 
 const HomeSection = () => {
+  // const navigate = useNavigate(); // Remove this line
+
   return (
     <section className="home-section">
       <div className="home-container">
@@ -38,7 +41,10 @@ const HomeSection = () => {
           ))}
         </div>
 
-        <button className="cta-button">Start Exploring →</button>
+        {/* Undo navigation handler, restore to a normal button */}
+        <button className="cta-button">
+          Start Exploring →
+        </button>
       </div>
     </section>
   );

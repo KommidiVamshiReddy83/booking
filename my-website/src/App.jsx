@@ -11,7 +11,7 @@ import ServiceApartments from './pages/Ourservices/ServiceApartments';
 import GuestHouses from './pages/Ourservices/GuestHouses';
 import BanquetHalls from './pages/Ourservices/BanquetHalls';
 import AboutUS from './pages/AboutUs.jsx';
-
+import OurServices from "./pages/Ourservices/OurServices"; // Adjust path if needed
 
 import AboutEasyStay from './pages/Footor/AboutEasyStay.jsx';
 import Careers from './pages/Footor/Careers.jsx';
@@ -67,7 +67,7 @@ function AppContent() {
   const isOwnerRoute = location.pathname.startsWith("/owner");
 
   return (
-    <>
+    <>npmnpm 
       {!isOwnerRoute && <NavbarLinks />}
       <div style={{ paddingTop: !isOwnerRoute ? '80px' : 0 }}>
         <Routes>
@@ -146,6 +146,7 @@ function AppContent() {
           <Route path="/owner/add-property/*" element={<AddPropertyRoutes />} />
           <Route path="/book/:id" element={<BookingPage />} />
           <Route path="/contact" element={<ContactUs />} />
+          <Route path="/ourservices" element={<OurServices />} />
         </Routes>
       </div>
     </>
